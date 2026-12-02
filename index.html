@@ -1,0 +1,53 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="description" content="PlacePrep – Beyond the Rumour Mill. Trusted campus placement preparation.">
+<title>Home | PlacePrep</title>
+<link rel="stylesheet" href="css/style.css">
+</head>
+<body data-page="home">
+<main id="content">
+  <p class="sub" style="margin-bottom:0">Hello, Student 👋</p>
+  <section class="hero">
+    <h1>Beyond the Rumour Mill</h1>
+    <p>Placement preparation you can trust. Every item shows where it came from and whether it has been verified.</p>
+    <a class="btn" href="roadmaps.html">Start preparing</a>
+  </section>
+
+  <section class="card" aria-labelledby="prog-h">
+    <div class="row between"><h2 id="prog-h" style="font-size:1rem">Your preparation progress</h2><b id="progPct" style="color:var(--teal);font-size:1.2rem">0%</b></div>
+    <div class="bar" style="margin:10px 0 6px"><i id="progBar" style="width:0"></i></div>
+    <small class="sub" id="progTxt"></small><div style="font-size:.88rem" id="continue"></div>
+  </section>
+
+  <div class="grid2">
+    <a class="quick" href="companies.html"><span>🏢</span>Company Hub<small>7 sample profiles</small></a>
+    <a class="quick" href="experiences.html"><span>💬</span>Interview Stories<small>Read or share</small></a>
+    <a class="quick" href="roadmaps.html"><span>🗺️</span>Roadmaps<small>8 tracks, track progress</small></a>
+    <a class="quick" href="questions.html"><span>❓</span>Question Bank<small>Search and filter</small></a>
+  </div>
+
+  <div class="sec-head"><h2>Featured companies</h2><a href="companies.html">See all</a></div>
+  <div class="hscroll" id="featured"></div>
+
+  <div class="sec-head"><h2>Recently added experiences</h2><a href="experiences.html">See all</a></div>
+  <div id="recent"></div>
+
+  <div class="sec-head"><h2>What students say</h2></div>
+  <p class="note">Sample reviews written for this demo. They are not from real users.</p>
+  <div id="reviews"></div>
+
+  <section class="card">
+    <h2 style="font-size:1rem;margin-bottom:8px">How we label information</h2>
+    <p style="margin-bottom:6px"><span class="badge ok">Verified</span> <small class="sub">Reviewed by an authorised admin or a reliable source.</small></p>
+    <p style="margin-bottom:6px"><span class="badge comm">Community Submitted</span> <small class="sub">Shared by students, not independently verified.</small></p>
+    <p><span class="badge rev">Needs Review</span> <small class="sub">Awaiting validation.</small></p>
+    <p class="src">In this demo, no item is marked Verified because all content is illustrative.</p>
+  </section>
+</main>
+<script src="js/data.js"></script>
+<script src="js/app.js"></script>
+</body>
+</html>
